@@ -65,7 +65,25 @@ Each key is a list of keycode names that are pressed together. For example:
 | `["ALT", "F4"]`        | Alt + F4           |
 | `["A"]`                | Types "a"          |
 
-Valid keycode names are any attribute of `adafruit_hid.keycode.Keycode` (e.g., `A`-`Z`, `ONE`-`NINE`, `F1`-`F24`, `CONTROL`, `SHIFT`, `ALT`, `WINDOWS`, `ENTER`, `ESCAPE`, `SPACE`, `TAB`, etc.).
+### Valid keycode names
+
+These are the attribute names from `adafruit_hid.keycode.Keycode`. Use exactly these strings in `config.json`.
+
+| Category | Names |
+|---|---|
+| Letters | `A` – `Z` |
+| Numbers | `ONE`, `TWO`, `THREE`, `FOUR`, `FIVE`, `SIX`, `SEVEN`, `EIGHT`, `NINE`, `ZERO` |
+| Function keys | `F1` – `F24` |
+| Modifiers | `CONTROL`, `SHIFT`, `ALT`, `WINDOWS`, `GUI`, `COMMAND`, `OPTION` |
+| Modifier (sided) | `LEFT_CONTROL`, `RIGHT_CONTROL`, `LEFT_SHIFT`, `RIGHT_SHIFT`, `LEFT_ALT`, `RIGHT_ALT`, `LEFT_GUI`, `RIGHT_GUI` |
+| Navigation | `UP_ARROW`, `DOWN_ARROW`, `LEFT_ARROW`, `RIGHT_ARROW`, `HOME`, `END`, `PAGE_UP`, `PAGE_DOWN` |
+| Editing | `ENTER`, `RETURN`, `ESCAPE`, `BACKSPACE`, `DELETE`, `INSERT`, `TAB`, `SPACEBAR`, `SPACE` |
+| Punctuation | `MINUS`, `EQUALS`, `LEFT_BRACKET`, `RIGHT_BRACKET`, `BACKSLASH`, `SEMICOLON`, `QUOTE`, `GRAVE_ACCENT`, `COMMA`, `PERIOD`, `FORWARD_SLASH` |
+| Locks | `CAPS_LOCK`, `SCROLL_LOCK`, `KEYPAD_NUMLOCK` |
+| Keypad | `KEYPAD_ZERO` – `KEYPAD_NINE`, `KEYPAD_PLUS`, `KEYPAD_MINUS`, `KEYPAD_ASTERISK`, `KEYPAD_FORWARD_SLASH`, `KEYPAD_ENTER`, `KEYPAD_PERIOD`, `KEYPAD_EQUALS` |
+| System | `PRINT_SCREEN`, `PAUSE`, `APPLICATION`, `POWER` |
+
+> **Common pitfall:** Arrow keys are `UP_ARROW`, `DOWN_ARROW`, etc. — not `UP`, `DOWN`. Using an invalid name will crash the firmware on boot.
 
 ### Available colors
 
