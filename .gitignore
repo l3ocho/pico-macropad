@@ -1,0 +1,16 @@
+# Device-generated
+boot_out.txt
+
+# macOS / filesystem metadata
+.fseventsd/
+.metadata_never_index
+.Trashes
+.Trash-1000
+
+# SD card mount
+sd/
+
+# Pre-compiled libraries (install via circup or Adafruit bundle)
+*.mpy
+lib/pyproject.toml
+lib/requirements.txt

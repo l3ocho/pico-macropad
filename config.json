@@ -1,0 +1,36 @@
+{
+  "profiles": {
+    "1": {
+      "color": "blue",
+      "keys": [
+        [["WINDOWS", "ONE"],   ["WINDOWS", "TWO"],   ["WINDOWS", "THREE"]],
+        [["WINDOWS", "FOUR"],  ["WINDOWS", "FIVE"],  ["WINDOWS", "SIX"]],
+        [["WINDOWS", "SEVEN"], ["WINDOWS", "EIGHT"], ["WINDOWS", "NINE"]]
+      ]
+    },
+    "2": {
+      "color": "green",
+      "keys": [
+        [["WINDOWS", "ONE"],   ["WINDOWS", "TWO"],   ["WINDOWS", "THREE"]],
+        [["WINDOWS", "FOUR"],  ["WINDOWS", "FIVE"],  ["WINDOWS", "SIX"]],
+        [["WINDOWS", "SEVEN"], ["WINDOWS", "EIGHT"], ["WINDOWS", "NINE"]]
+      ]
+    },
+    "3": {
+      "color": "yellow",
+      "keys": [
+        [["WINDOWS", "ONE"],   ["WINDOWS", "TWO"],   ["WINDOWS", "THREE"]],
+        [["WINDOWS", "FOUR"],  ["WINDOWS", "FIVE"],  ["WINDOWS", "SIX"]],
+        [["WINDOWS", "SEVEN"], ["WINDOWS", "EIGHT"], ["WINDOWS", "NINE"]]
+      ]
+    },
+    "4": {
+      "color": "orange",
+      "keys": [
+        [["WINDOWS", "ONE"],   ["WINDOWS", "TWO"],   ["WINDOWS", "THREE"]],
+        [["WINDOWS", "FOUR"],  ["WINDOWS", "FIVE"],  ["WINDOWS", "SIX"]],
+        [["WINDOWS", "SEVEN"], ["WINDOWS", "EIGHT"], ["WINDOWS", "NINE"]]
+      ]
+    }
+  }
+}
