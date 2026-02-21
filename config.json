@@ -1,4 +1,9 @@
 {
+  "system": [
+    {"keys": ["VOLUME_INCREMENT"], "type": "consumer", "color": "white"},
+    {"keys": ["VOLUME_DECREMENT"], "type": "consumer", "color": "white"},
+    {"keys": ["MUTE"],             "type": "consumer", "color": "white"}
+  ],
   "profiles": {
     "1": {
       "color": "blue",

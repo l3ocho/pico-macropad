@@ -12,6 +12,7 @@ cc = ConsumerControl(usb_hid.devices)
 profiles = KeypadManager(VAR.MY_KEYS)
 
 while True:
+    keypad.update()
     for key in keypad.keys:
         profiles.system(key)
 
