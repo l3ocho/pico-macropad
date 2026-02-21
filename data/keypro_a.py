@@ -34,6 +34,21 @@ for _id, _profile in _config["profiles"].items():
             }
     _launcher[_num] = _keys
 
+_system = {}
+for _row, _entry in enumerate(_config.get("system", [])):
+    _key_type = _entry.get("type", "keyboard")
+    _color = _COLOR_MAP.get(_entry.get("color", "white"), COLORS.white)
+    if _key_type == "consumer":
+        _code = getattr(ConsumerControlCode, _entry["keys"][0])
+    else:
+        _code = tuple(getattr(Keycode, name) for name in _entry["keys"])
+    _system[(_row, 3)] = {
+        "code": _code,
+        "type": _key_type,
+        "color": _color,
+        "brightness": 0.5,
+    }
+
 del _config
 
 _SWITCHER_POSITIONS = {(3, 0): 1, (3, 1): 2, (3, 2): 3, (3, 3): 4}
@@ -41,11 +56,7 @@ _SWITCHER_POSITIONS = {(3, 0): 1, (3, 1): 2, (3, 2): 3, (3, 3): 4}
 MY_KEYS = {
     "launcher": _launcher,
 
-    "system": {
-        (0, 3): {"code": ConsumerControlCode.VOLUME_INCREMENT, "type": "consumer", "color": COLORS.white, "brightness": 0.5},
-        (1, 3): {"code": ConsumerControlCode.VOLUME_DECREMENT, "type": "consumer", "color": COLORS.white, "brightness": 0.5},
-        (2, 3): {"code": ConsumerControlCode.MUTE, "type": "consumer", "color": COLORS.white, "brightness": 0.5},
-    },
+    "system": _system,
 
     "switcher": {
         profile: {
